@@ -4,4 +4,4 @@ Welcome to the APIKiller wiki!<br/><br/>
 
 </h2>
 
-<h3 align="center"><a href="./usage">食用宝典</a> **·** <a href="./develop">二次开发文档</a></h3>
+<h3 align="center"><a href="./usage">食用宝典</a> · <a href="./develop">二次开发文档</a></h3>
